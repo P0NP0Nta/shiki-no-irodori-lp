@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: shiki-no-irodori-lp
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: ./
